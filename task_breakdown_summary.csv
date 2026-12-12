@@ -1,0 +1,6 @@
+task_type,complexity,requests,small_routed_pct,token_cap_blocks,avg_quality,escalation_rate_pct,exact_cost,sla_floor,max_esc,sla_status
+account_security,high,501,0.0,0,0.9377,0.0,5.56,0.9,0.03,PASS
+faq_policy,low,3024,69.64,918,0.9009,0.0,6.53,0.85,0.05,PASS
+order_status,low,4034,69.48,1231,0.917,0.0,7.77,0.85,0.05,PASS
+product_troubleshooting,medium,1467,0.0,0,0.919,0.0,13.52,0.88,0.08,PASS
+refund_dispute,high,974,0.0,0,0.9095,0.0,10.48,0.9,0.05,PASS
